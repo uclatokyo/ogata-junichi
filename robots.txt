@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uclatokyo.github.io/ogata-junichi/sitemap.xml
