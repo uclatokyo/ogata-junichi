@@ -187,6 +187,8 @@ a{color:inherit;text-decoration:none}
 .topbar.solid .brand{opacity:1}
 .topbar .brand small{display:block;font-family:"EB Garamond",serif;font-style:italic;font-weight:400;font-size:.66rem;letter-spacing:.04em;color:var(--orange-soft);opacity:.95}
 .topbar .btn{padding:11px 22px;font-size:.9rem}
+.btn-back{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border:1px solid rgba(255,255,255,.38);border-radius:999px;color:#fff;font-size:.82rem;text-decoration:none;background:rgba(0,0,0,.22);transition:background .2s,border-color .2s;white-space:nowrap}
+.btn-back:hover{background:rgba(0,0,0,.44);border-color:rgba(255,255,255,.75)}
 
 /* ---- HERO ---- */
 .hero{
@@ -442,7 +444,10 @@ footer a{color:var(--orange-soft)}
 
 <div class="topbar" id="topbar">
   <div class="wrap">
-    <div class="brand">プロジェクトマネジメント論<small>Theory of Project Management</small></div>
+    <div style="display:flex;align-items:center;gap:14px">
+      <a href="index.html" class="btn-back">← トップへ</a>
+      <div class="brand">プロジェクトマネジメント論<small>Theory of Project Management</small></div>
+    </div>
     <a class="btn btn-primary" href="https://amzn.asia/d/00dXmWo4" target="_blank" rel="noopener">Amazonで購入</a>
   </div>
 </div>
@@ -607,17 +612,17 @@ footer a{color:var(--orange-soft)}
       <div class="author-side">
         <div class="en">Junichi Ogata</div>
         <div class="jp">尾形 順一</div>
-        <div class="role">プロジェクトマネジメントの実務家・専門家<br>総合コンサルティングファーム ディレクター／私立大学教員／日本プロジェクトマネジメント協会 講師</div>
+        <div class="role">プロジェクトマネジメントの実務家・専門家<br>総合コンサルティングファーム ディレクター／大学教員／日本プロジェクトマネジメント協会 講師</div>
       </div>
       <div class="author-body">
-        <p>ビジネス変革とDXを成功に導く、アジャイル・ビジネスアナリシス・チェンジマネジメント、プロジェクトマネジメントの実践家・専門家。日立製作所 金融システム事業部でフロントエンドからバックエンド全般を経験、デロイト トーマツ コンサルティングで大規模プロジェクトの第三者評価・リスクマネジメント・アジャイルガバナンスに従事。リッジラインズ（旧 富士通総研）創業期メンバーとして、大規模アジャイル（100名規模）・エンタープライズアーキテクチャ・組織的変革管理をリードし、現職に至ります。</p>
-        <p>政府機関・自治体・情報通信・自動車製造・精密機器・化学・金融・保険・広告など、多様な業種のコンサルティングとシステム開発を主導。「使う側」と「作る側」の双方から、ビジネス・業務・プロセス × システムの両輪での支援を大切にしています。PM経験50案件以上、有識者・SME参画含め100案件以上、企業支援は100社近く、経営者・役員・リーダー1,000名以上と向き合ってきた実務家です。</p>
+        <p>プロジェクトマネジメントとアジャイルの実務家・専門家。早稲田大学 国際情報通信修士、明治大学 経営管理修士(MBA)。農協の金融機関、日立製作所 金融システム事業部、デロイト トーマツ コンサルティングで大規模プロジェクトの第三者評価・リスクマネジメント・ガバナンスに従事し、リッジラインズ(旧 富士通総研)創業期メンバーを経て現職。大規模プロジェクトのリスク&amp;ガバナンス、IT投資マネジメント、エンタープライズアーキテクチャ、組織的変革管理をリードしてきた。</p>
+        <p>政府機関・自治体・情報通信・自動車製造・精密機器・化学・金融・保険・広告など、多様な業種のコンサルティングとシステム開発を主導。PM経験50案件以上、企業支援は100社近く、経営者・役員・リーダー1,000名以上と向き合ってきた実務家である。PMBOK・PRINCE2・P2Mを軸に、理論と実践の両面から、計画・リスク・品質・ガバナンスを一体で設計し、プロジェクトを成功と価値提供まで導くことを信条とする。</p>
         <ul class="creds">
-          <li>日米欧3ヶ国のPM標準・アジャイル方法論に精通。9団体の専門認定を持つ国内有数の実践家・専門家</li>
-          <li>PMで3団体の最上位認定、アジャイルでPO・スクラムマスター・大規模アジャイルの最上位認定を取得。ウォーターフォールからのアジャイルシフトを得意とする</li>
+          <li>日米欧3ヶ国のPM標準・アジャイル方法論に精通する国内有数の実践家・専門家</li>
+          <li>プロジェクトマネジメントの最上位認定を保有。大規模プロジェクトの計画・リスク・ガバナンス設計を得意とする</li>
           <li>PMP、PRINCE2 Practitioner、CSP-PO、CSP-SM、LeSS Practitioner、ITストラテジスト、TOGAF、ITIL Expert ほか資格20以上</li>
           <li>大使館レセプションの招聘講演、イベント登壇・セミナー講師、大学講演、寄稿記事等 30件以上</li>
-          <li>社会貢献として大学・日本PM協会で講師を務め、途上国（インド・チベット・ブータン）の教育支援・里親。日本赤十字社の活動で銀色有功章を受章</li>
+          <li>社会貢献として大学・日本PM協会で講師を務め、日本赤十字社の活動で銀色有功章を受章。途上国(インド・チベット・ブータン)の教育支援・里親</li>
         </ul>
       </div>
     </div>
@@ -649,20 +654,14 @@ footer a{color:var(--orange-soft)}
       <div class="eyebrow">Contact</div>
       <h2>学術機関・団体・法人からのお問い合わせ</h2>
     </div>
-    <p class="contact-note">本書および著者の活動について、<span class="em">学術機関・団体・法人の皆さま</span>からのお問い合わせを承っております。取材・寄稿、書籍の引用・参照、講演等のご相談にご利用ください。<br>※個人のお客様からのご感想・ご意見には、本フォームでは対応いたしかねます。</p>
+    <p class="contact-note">本書および著者の活動について、<span class="em">学術機関・団体・法人の皆さま</span>からのお問い合わせを承っております。書籍の引用・参照・取材・寄稿・講演等のご相談にご利用ください。<br>※個人のお客様からのご感想・ご意見には、本フォームでは対応いたしかねます。</p>
     <div style="text-align:center;margin-top:8px">
       <a class="btn btn-primary" href="https://forms.gle/T52YDhzddditPcxq5" target="_blank" rel="noopener">お問い合わせフォームを開く <span class="arw">→</span></a>
+      <div style="margin-top:16px"><a href="privacy.html" style="color:inherit;opacity:.78;font-size:.88rem;text-decoration:underline;text-underline-offset:3px">個人情報の取り扱いについて</a></div>
     </div>
   </div>
 </section>
 
-<footer>
-  <div class="wrap">
-    <div class="pub">パノラボ</div>
-    <div>『プロジェクトマネジメント論』尾形 順一 著</div>
-    <div style="margin-top:8px">ご購入は <a href="https://amzn.asia/d/00dXmWo4" target="_blank" rel="noopener">Amazon</a> ・ <a href="https://books.rakuten.co.jp/rb/18475344/" target="_blank" rel="noopener">楽天ブックス</a> ・ <a href="https://www.maruzenjunkudo.co.jp/products/9784910786124" target="_blank" rel="noopener">丸善ジュンク堂</a> から</div>
-  </div>
-</footer>
 
 <script>
 // sticky topbar solid on scroll
